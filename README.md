@@ -3,11 +3,13 @@
 <div align="center">
 
 [![GitHub Repo](https://img.shields.io/badge/GitHub-avanijain4020--lang%2Fblogify-blue?style=for-the-badge&logo=github)](https://github.com/avanijain4020-lang/blogify)
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-Visit%20Site-success?style=for-the-badge&logo=vercel)](https://github.com/avanijain4020-lang/blogify)
+[![Live Demo](https://img.shields.io/badge/🌐%20Live%20Demo-Visit%20Site-success?style=for-the-badge)](https://avanijain4020-lang.github.io/blogify)
 [![React](https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge&logo=react)](https://react.dev)
 [![Node.js](https://img.shields.io/badge/Node.js-Express-339933?style=for-the-badge&logo=node.js)](https://nodejs.org)
 [![MongoDB](https://img.shields.io/badge/Database-MongoDB-47A248?style=for-the-badge&logo=mongodb)](https://www.mongodb.com)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.0-3178C6?style=for-the-badge&logo=typescript)](https://www.typescriptlang.org)
+
+### 🌐 [https://avanijain4020-lang.github.io/blogify](https://avanijain4020-lang.github.io/blogify)
 
 </div>
 
